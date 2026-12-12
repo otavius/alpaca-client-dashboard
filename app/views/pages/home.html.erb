@@ -2,3 +2,7 @@
   <h1 class="font-bold text-3xl">Trading Dashboard</h1>
   <%= Date.current.strftime("%A, %B %-d, %Y") %>
 </div>
+
+<div>
+  <%= button_to "Log out", session_path, method: :delete %>
+</div>
